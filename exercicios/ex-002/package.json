@@ -1,0 +1,16 @@
+{
+  "name": "ex-002",
+  "version": "1.0.0",
+  "description": "Backend do barco entre ilhas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
